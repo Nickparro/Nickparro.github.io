@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nick Parro · Game Developer</title>
+  <meta name="description" content="Nick Parro (Nicolas Parroquiano) is a game developer and software engineer in Bogotá. Lead at Goat Studios: The Dinner, It's Not a Bomb!, Hadalis, Money Laundering and A Last Haul.">
+  <meta name="theme-color" content="#0B0E21">
+  <meta property="og:title" content="Nick Parro · Game Developer">
+  <meta property="og:description" content="Unity and C# game developer. Shipping on Steam with Goat Studios.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://nickparro.github.io/assets/img/projects/its-not-a-bomb/key.jpg">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600..900&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Nick Parro","alternateName":"Nicolas Parroquiano","jobTitle":"Game Developer","url":"https://nickparro.github.io/","sameAs":["https://github.com/Nickparro","https://www.linkedin.com/in/nicolasparroquiano/","https://nicoparroquiano.itch.io/"]}</script>
+</head>
+<body>
+  <a class="skip" href="#games">Skip to the games</a>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="Nick Parro, home">
+      <span class="nav__mark" aria-hidden="true">NP</span>
+      <span class="nav__name">Nick Parro</span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#games">Games</a>
+      <a href="#experience">Experience</a>
+      <a href="#art">Art</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn--small btn--ghost nav__cv" id="cvTop" href="#" target="_blank" rel="noopener">CV</a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="vw" aria-hidden="true">
+        <div class="vw__sky">
+          <div class="vw__sun"><div class="vw__disc"></div></div>
+        </div>
+        <svg class="vw__peaks" viewBox="0 0 1440 100" preserveAspectRatio="none">
+          <defs><linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2478"/><stop offset="1" stop-color="#150f3b"/></linearGradient></defs>
+          <path d="M0 100V64L70 50L140 72L220 30L300 68L360 54L440 84L520 66L580 100H860L930 76L1010 56L1090 82L1180 38L1260 70L1340 50L1440 68V100Z" fill="url(#pk)" stroke="rgba(255,150,200,.45)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <div class="vw__floor"><div class="vw__grid"><div class="vw__lines"></div></div></div>
+        <img class="layer" style="--d:16;--s:.06" src="bank/palmera.png" alt="" decoding="async">
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__copy">
+        <p class="eyebrow hero__eyebrow" data-enter style="--i:0"><span class="hero__role">Game Developer <span>·</span> Software Engineer</span><span class="jp" aria-hidden="true">ゲーム開発者</span></p>
+        <h1 class="hero__title" aria-label="Nick Parro">
+          <span class="line"><span data-enter style="--i:1">Nick</span></span>
+          <span class="line"><span data-enter style="--i:2">Parro</span></span>
+        </h1>
+      </div>
+
+      <div class="hero__scene--front" aria-hidden="true">
+        <img class="layer" style="--d:34;--s:-.3" src="bank/leaf.png" alt="" decoding="async">
+      </div>
+
+      <div class="hero__foot">
+        <div class="win" data-enter style="--i:3">
+          <div class="win__bar" aria-hidden="true"><i></i><i></i><i></i><span>hello.txt</span></div>
+          <div class="win__body">
+            <p>Hi! My real name is <strong>Nicolas Parroquiano</strong>, but everyone calls me <strong>Nick Parro</strong>.</p>
+            <p>I build multiplayer games in Unity and C#. Lead at Goat Studios: <strong class="hero__strong">The Dinner</strong> is on Steam and <strong class="hero__strong"><span id="inabCountdown">It’s Not a Bomb!</span></strong></p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#games">See the games</a>
+              <a class="btn btn--ghost" id="cvHero" href="#" target="_blank" rel="noopener">Download CV</a>
+            </div>
+          </div>
+        </div>
+        <a class="hero__scroll" href="#games" data-enter style="--i:4" aria-label="Scroll to the games"><span>Scroll</span><i aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <!-- GAMES / SHOWCASE -->
+    <section class="showcase" id="games" aria-labelledby="gamesLabel">
+      <div class="stage" id="stage" aria-live="polite">
+        <div class="stage__bg" id="stageBg" aria-hidden="true"></div>
+        <div class="stage__inner wrap">
+          <p class="eyebrow" id="gamesLabel">Selected games</p>
+          <div class="stage__content" id="stageContent"></div>
+        </div>
+        <div class="shelf wrap" aria-label="Featured games">
+          <h2 class="shelf__title">Featured</h2>
+          <ol class="shelf__list" id="shelf"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHIVE -->
+    <section class="section archive" id="archive" aria-labelledby="archiveTitle">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Earlier work</p>
+          <h2 id="archiveTitle">Jams, bootcamps and where it started.</h2>
+        </header>
+        <ul class="archive__grid" id="archiveGrid"></ul>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section experience" id="experience" aria-labelledby="expTitle">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Experience</p>
+          <h2 id="expTitle">Shipping games, services and tests.</h2>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+        <div class="edu" id="edu"></div>
+      </div>
+    </section>
+
+    <!-- ART -->
+    <section class="section art" id="art" aria-labelledby="artTitle">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Art</p>
+          <h2 id="artTitle">Posters, sketches and UI I draw for my own games.</h2>
+        </header>
+        <ul class="art__grid" id="artGrid"></ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="wrap about__grid">
+        <figure class="about__figure">
+          <img src="bank/me.svg" alt="Illustration of Nick Parro" width="420" height="420" loading="lazy" decoding="async">
+        </figure>
+        <div class="about__text">
+          <p class="eyebrow">About</p>
+          <h2 id="aboutTitle">A developer who also cares how it feels to play.</h2>
+          <p>I’m a software engineer from Bogotá who builds games in Unity and C#. At Goat Studios I lead five projects, mixing planning with hands-on gameplay, UI/UX and QA work.</p>
+          <p>Before that I wired the OpenAI API into Unity at Colombia Games, built REST APIs and microservices in .NET, and tested healthcare software against SQL data. I explain technical things in plain words, and I like shipping.</p>
+          <dl class="stats">
+            <div><dt>Projects led</dt><dd>5</dd></div>
+            <div><dt>On Steam</dt><dd>2</dd></div>
+            <div><dt>Languages</dt><dd>ES · EN</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="wrap skills" id="skills"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contactTitle" class="contact__title">Let’s make something people want to play.</h2>
+        <a class="contact__mail" id="mailLink" href="#">Email me</a>
+        <ul class="contact__links" id="contactLinks"></ul>
+      </div>
+      <div class="horizon" aria-hidden="true">
+        <div class="horizon__sun"></div>
+        <div class="vw__floor horizon__floor"><div class="vw__grid"><div class="vw__lines"></div></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <p>© 2026 Nick Parro · Bogotá, Colombia</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL (opens at #/games/<slug>) -->
+  <div class="proj" id="proj" role="dialog" aria-modal="true" aria-labelledby="projTitle" hidden tabindex="-1">
+    <div class="proj__bar">
+      <button class="iconbtn" id="projClose" aria-label="Close project"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><span>All games</span></button>
+      <div class="proj__pager">
+        <button class="iconbtn iconbtn--round" id="projPrev" aria-label="Previous project"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button>
+        <button class="iconbtn iconbtn--round" id="projNext" aria-label="Next project"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></button>
+      </div>
+    </div>
+    <div class="proj__scroll" id="projScroll"></div>
+  </div>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <button class="iconbtn iconbtn--round lightbox__close" id="lightboxClose" aria-label="Close image"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>
+    <img id="lightboxImg" alt="">
+  </dialog>
+
+  <noscript><p style="padding:2rem;color:#fff">This portfolio needs JavaScript. Find me on <a href="https://github.com/Nickparro" style="color:#FFC978">GitHub</a> or <a href="https://www.linkedin.com/in/nicolasparroquiano/" style="color:#FFC978">LinkedIn</a>.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

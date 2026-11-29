@@ -7,7 +7,7 @@ export const person = {
   name: 'Nick Parro',
   fullName: 'Nicolas Parroquiano', // only explained in the first billboard slide
   email: 'nicoparroquiano@gmail.com', // from CV, confirm it is the public one
-  cv: 'https://drive.google.com/file/d/1RKUzkPTBMWGukM3zkx-DkY-kxgdHv4ij/view?usp=sharing',
+  cv: 'https://drive.google.com/file/d/1dWqdTj-YD5OdKEpp1B3kUksE2f69rcAF/view?usp=sharing',
   links: [
     { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/nicolasparroquiano/', hint: 'in/nicolasparroquiano' },
     { id: 'github', label: 'GitHub', href: 'https://github.com/Nickparro', hint: 'Nickparro' },

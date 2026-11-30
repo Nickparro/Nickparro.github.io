@@ -575,18 +575,20 @@ export const experience = [
     accent: '#FF8FC8',
     points: T(
       [
-        "Led 5 Unity game projects to release, shipping The Dinner on Steam (Nov 2025) and launching It’s Not a Bomb! on Steam (Dec 2026).",
-        "Delivered the It’s Not a Bomb! Steam build with 4-language localization, full controller support and Steam lobbies for online multiplayer.",
-        "Built online co-op multiplayer on Unity Netcode for Hadalis and a 46-upgrade roguelite economy tuned with a balance simulator for Money Laundering.",
-        "Organized delivery with Scrum and Kanban, turning requirements into prioritized tasks across programming, design, UI/UX, animation and QA.",
-        "Accelerated planning, documentation and development with Claude and Claude Skills, and built updatable post-launch content.",
+        "Lead five video game projects, including The Dinner (released on Steam in November 2025) and It’s Not a Bomb! (releasing December 4, 2026), combining project planning and delivery coordination with hands-on programming, design and QA contributions.",
+        "Turned product requirements into prioritized tasks and deliverables across programming, design, UI/UX, animation and quality assurance, keeping progress visible with Scrum and Kanban.",
+        "Aligned technical and non-technical stakeholders on project needs by adapting terminology and level of detail to each audience.",
+        "Programmed interactions and puzzle logic for The Dinner, including Resident Evil-style knob-turning and pattern puzzles spread across different scenes, while leading the team that delivered a first-person psychological horror game in November 2025.",
+        "Applied Claude and Claude Skills to support planning, documentation and development work across the studio’s projects.",
+        "Building updatable content for The Dinner and It’s Not a Bomb! so new content can ship after launch.",
       ],
       [
-        "Lideré 5 proyectos de juegos en Unity hasta su lanzamiento: publiqué The Dinner en Steam (nov 2025) y lancé It’s Not a Bomb! en Steam (dic 2026).",
-        "Entregué el build de Steam de It’s Not a Bomb! con localización en 4 idiomas, soporte completo de control y lobbies de Steam para multijugador online.",
-        "Construí el multijugador cooperativo online sobre Unity Netcode de Hadalis y una economía roguelite de 46 mejoras, afinada con un simulador de balance, en Money Laundering.",
-        "Organicé las entregas con Scrum y Kanban, convirtiendo requisitos en tareas priorizadas entre programación, diseño, UI/UX, animación y QA.",
-        "Aceleré la planeación, la documentación y el desarrollo con Claude y Claude Skills, y construí contenido actualizable para después del lanzamiento.",
+        "Lidero cinco proyectos de videojuegos, entre ellos The Dinner (publicado en Steam en noviembre de 2025) e It’s Not a Bomb! (lanzamiento el 4 de diciembre de 2026), combinando la planeación y coordinación de entregas con aportes prácticos de programación, diseño y QA.",
+        "Convertí requisitos de producto en tareas y entregables priorizados entre programación, diseño, UI/UX, animación y control de calidad, manteniendo el avance visible con Scrum y Kanban.",
+        "Alineé a públicos técnicos y no técnicos sobre las necesidades del proyecto, adaptando la terminología y el nivel de detalle a cada audiencia.",
+        "Programé las interacciones y la lógica de puzzles de The Dinner, incluidos puzzles de girar perillas al estilo Resident Evil y de patrones repartidos en distintas escenas, mientras lideraba al equipo que entregó un juego de terror psicológico en primera persona en noviembre de 2025.",
+        "Apliqué Claude y Claude Skills para apoyar la planeación, la documentación y el desarrollo en los proyectos del estudio.",
+        "Construyo contenido actualizable para The Dinner e It’s Not a Bomb! para poder publicar contenido nuevo después del lanzamiento.",
       ]
     ),
   },
@@ -601,14 +603,54 @@ export const experience = [
     accent: '#7EE8E0',
     points: T(
       [
-        "Integrated the OpenAI API into Unity to power AI-driven character conversations tied to player decisions and in-game events.",
-        "Co-led an online multiplayer game with AI features over a REST API and built REST APIs and microservices in C#/.NET.",
-        "Shipped UI animation and screen flow for Postly (Android & iOS) and an isometric grid building system, verified with NUnit and xUnit tests.",
+        "Integrated the OpenAI API into Unity to power AI-driven character conversations, connecting generated dialogue to player interactions, narrative decisions and dynamic in-game events.",
+        "Co-led an online multiplayer Unity project with AI functionality delivered through a REST API, clarifying requirements, organizing tasks and coordinating deliverables with Scrum and Kanban.",
+        "Developed REST APIs and microservices using C# and .NET Framework for the company’s projects.",
+        "Structured two projects with layered architecture and the MVC, Repository and Singleton patterns, separating responsibilities for maintainable implementation.",
+        "Wrote and executed unit tests with NUnit and xUnit to verify code behavior and detect errors.",
+        "Automated processes with n8n and used Claude and Claude Skills to support project activities.",
+        "Designed and implemented a configurable isometric grid-based building system supporting object placement, rotation, flipping, repositioning and resizing.",
+        "Delivered the complete UI animation and screen-transition flow for Postly, a 2D hyper-casual casino-style mobile game on Android and iOS with its own scoring system, using Unity, DOTween, UI animation systems and 2D particle systems.",
+        "Created interface wireframes in Figma and translated them into working Unity screens, connecting UI/UX design with in-engine implementation.",
+        "Designed HUD elements and refined animation timing, transitions and visual feedback to improve interaction clarity, usability and overall product quality.",
+        "Implemented updatable content in Postly and Qwestar, and distributed test builds through App Store (TestFlight) and Google Play closed testing.",
+        "Communicated project needs and technical considerations to stakeholders with different backgrounds, adjusting language and detail to the audience.",
       ],
       [
-        "Integré la API de OpenAI en Unity para dar vida a conversaciones de personajes con IA, ligadas a las decisiones del jugador y a eventos del juego.",
-        "Co-lideré un juego multijugador online con funciones de IA sobre una REST API y construí REST APIs y microservicios en C#/.NET.",
-        "Entregué la animación de UI y el flujo de pantallas de Postly (Android e iOS) y un sistema de construcción en grilla isométrica, validados con pruebas NUnit y xUnit.",
+        "Integré la API de OpenAI en Unity para dar vida a conversaciones de personajes con IA, conectando el diálogo generado con las interacciones del jugador, las decisiones narrativas y eventos dinámicos del juego.",
+        "Co-lideré un proyecto multijugador online en Unity con funciones de IA sobre una REST API, aclarando requisitos, organizando tareas y coordinando entregables con Scrum y Kanban.",
+        "Desarrollé REST APIs y microservicios con C# y .NET Framework para los proyectos de la compañía.",
+        "Estructuré dos proyectos con arquitectura por capas y los patrones MVC, Repository y Singleton, separando responsabilidades para una implementación mantenible.",
+        "Escribí y ejecuté pruebas unitarias con NUnit y xUnit para verificar el comportamiento del código y detectar errores.",
+        "Automaticé procesos con n8n y usé Claude y Claude Skills para apoyar las actividades del proyecto.",
+        "Diseñé e implementé un sistema de construcción en grilla isométrica configurable, con colocación, rotación, volteo, reubicación y cambio de tamaño de objetos.",
+        "Entregué toda la animación de UI y el flujo de transiciones de pantalla de Postly, un juego móvil 2D hipercasual estilo casino en Android e iOS con su propio sistema de puntaje, usando Unity, DOTween, sistemas de animación de UI y partículas 2D.",
+        "Creé wireframes de interfaz en Figma y los llevé a pantallas funcionales en Unity, conectando el diseño UI/UX con la implementación en el motor.",
+        "Diseñé elementos de HUD y afiné tiempos de animación, transiciones y feedback visual para mejorar la claridad de la interacción, la usabilidad y la calidad del producto.",
+        "Implementé contenido actualizable en Postly y Qwestar, y distribuí builds de prueba por App Store (TestFlight) y las pruebas cerradas de Google Play.",
+        "Comuniqué las necesidades del proyecto y las consideraciones técnicas a interesados con distintos perfiles, ajustando el lenguaje y el detalle a la audiencia.",
+      ]
+    ),
+  },
+  {
+    id: 'gtech',
+    from: '2021-11',
+    to: '2022-08',
+    period: T('Nov 2021 — Aug 2022', 'Nov 2021 — Ago 2022'),
+    role: T('Sales Representative & Computer Assembly Technician', 'Asesor de ventas y técnico de ensamble de computadores'),
+    org: 'Gtech Systems',
+    place: 'Bogotá',
+    accent: '#FF7AA8',
+    points: T(
+      [
+        "Converted technical consultations into multiple sales by identifying customer needs and recommending gaming PC configurations and components matched to each requirement.",
+        "Earned recognition for service quality and recommendations by explaining specifications and performance considerations in accessible language, supporting informed purchase decisions.",
+        "Assembled custom computers to customer-selected configurations, applying hardware component knowledge.",
+      ],
+      [
+        "Convertí consultas técnicas en varias ventas identificando las necesidades de cada cliente y recomendando configuraciones y componentes de PC gamer acordes a cada requerimiento.",
+        "Obtuve reconocimiento por la calidad del servicio y las recomendaciones, explicando especificaciones y rendimiento en lenguaje accesible para apoyar decisiones de compra informadas.",
+        "Ensamblé computadores a medida según las configuraciones elegidas por el cliente, aplicando mi conocimiento de componentes de hardware.",
       ]
     ),
   },
@@ -623,10 +665,14 @@ export const experience = [
     accent: '#FFB98A',
     points: T(
       [
-        "Validated data consistency in a healthcare management system by running functional test cases and SQL JOIN queries on PostgreSQL and SQL Server.",
+        "Executed functional test cases on user-data forms of a healthcare management system, verifying that form updates were stored correctly and reflected in the resulting user status.",
+        "Validated data consistency by writing SQL JOIN queries across tables in PostgreSQL and SQL Server.",
+        "Tested scenarios covering personal information, contributor status, health payment status, deceased status, marital status and head-of-household status, comparing actual results with expected behavior.",
       ],
       [
-        "Validé la consistencia de datos de un sistema de gestión de salud ejecutando casos de prueba funcionales y consultas SQL JOIN en PostgreSQL y SQL Server.",
+        "Ejecuté casos de prueba funcionales en los formularios de datos de usuario de un sistema de gestión de salud, verificando que las actualizaciones se guardaran bien y se reflejaran en el estado resultante del usuario.",
+        "Validé la consistencia de los datos escribiendo consultas SQL JOIN entre tablas en PostgreSQL y SQL Server.",
+        "Probé escenarios de información personal, estado de cotizante, estado de pago de salud, fallecimiento, estado civil y cabeza de hogar, comparando los resultados reales con el comportamiento esperado.",
       ]
     ),
   },
@@ -641,28 +687,14 @@ export const experience = [
     accent: '#B49BFF',
     points: T(
       [
-        "Detected gameplay, usability and multiplayer defects through structured and exploratory testing, delivering reproducible bug reports.",
+        "Identified gameplay defects, unexpected behavior, usability issues and multiplayer inconsistencies through structured functional and exploratory testing of the single-player and multiplayer modes of a game demo.",
+        "Produced actionable defect reports with reproduction conditions, observed behavior, expected results and gameplay context, helping the development team debug and resolve issues.",
+        "Validated core mechanics, player interactions and level behavior with a focus on functionality and user experience.",
       ],
       [
-        "Detecté defectos de gameplay, usabilidad y multijugador con pruebas estructuradas y exploratorias, entregando reportes de errores reproducibles.",
-      ]
-    ),
-  },
-  {
-    id: 'gtech',
-    from: '2021-11',
-    to: '2022-08',
-    period: T('Nov 2021 — Aug 2022', 'Nov 2021 — Ago 2022'),
-    role: T('Sales Representative & PC Assembly Technician', 'Asesor de ventas y técnico de ensamble de PC'),
-    org: 'Gtech Systems',
-    place: 'Bogotá',
-    accent: '#FF7AA8',
-    points: T(
-      [
-        "Converted technical consultations into sales by recommending gaming PC builds, and assembled custom computers.",
-      ],
-      [
-        "Convertí consultas técnicas en ventas recomendando equipos gamer, y ensamblé computadores a medida.",
+        "Identifiqué defectos de gameplay, comportamientos inesperados, problemas de usabilidad e inconsistencias multijugador con pruebas funcionales y exploratorias de los modos un jugador y multijugador de una demo.",
+        "Elaboré reportes de errores accionables con condiciones de reproducción, comportamiento observado, resultado esperado y contexto de juego, ayudando al equipo a depurar y resolver los problemas.",
+        "Validé las mecánicas centrales, las interacciones del jugador y el comportamiento de los niveles, con foco en la funcionalidad y la experiencia de usuario.",
       ]
     ),
   },

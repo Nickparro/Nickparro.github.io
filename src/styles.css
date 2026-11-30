@@ -501,6 +501,7 @@ button.chip:hover { background: rgba(239, 231, 220, 0.16); border-color: var(--l
 
 
 /* ───────────── showcase: one viewer for every project ───────────── */
+.showcase, .showcase * { overflow-anchor: none; }
 .showcase { position: relative; isolation: isolate; padding: 64px var(--gutter) 56px; margin-bottom: 36px; scroll-margin-top: calc(var(--nav-h) - 8px); border-block: 1px solid rgba(242, 140, 58, 0.4); box-shadow: 0 -24px 60px -30px rgba(0, 0, 0, 0.9), 0 24px 60px -30px rgba(0, 0, 0, 0.9); }
 .showcase::before { content: ''; position: absolute; left: 0; right: 0; top: -1px; height: 2px; z-index: 1; background: linear-gradient(90deg, var(--teal), var(--orange) 55%, transparent); }
 .showcase__bg { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; background: #020f11; }

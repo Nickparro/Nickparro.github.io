@@ -16,6 +16,24 @@ export const listFor = (filter) => (filter === 'all' ? projects : projects.filte
 
 const pad = (n) => String(n).padStart(2, '0');
 
+/* Scroll a rail only when the chosen item is not fully visible, and then only by the amount needed (plus a little margin).
+   Measured with bounding boxes, so it never jumps back to the start. */
+function keepInView(box, item) {
+  if (!box || !item) return;
+  const b = box.getBoundingClientRect(), i = item.getBoundingClientRect();
+  const m = 28;
+  let dx = 0, dy = 0;
+  if (box.scrollWidth > box.clientWidth + 1) {
+    if (i.left < b.left + m) dx = i.left - b.left - m;
+    else if (i.right > b.right - m) dx = i.right - b.right + m;
+  }
+  if (box.scrollHeight > box.clientHeight + 1) {
+    if (i.top < b.top) dy = i.top - b.top - 6;
+    else if (i.bottom > b.bottom) dy = i.bottom - b.bottom + 6;
+  }
+  if (dx || dy) box.scrollBy({ left: dx, top: dy, behavior: reducedMotion() ? 'auto' : 'smooth' });
+}
+
 // floating particles of the header box (position, speed, delay, colour)
 const DOTS = [
   { '--x': '8%', '--d': '9s', '--w': '0s', '--c': '#f28c3a' },
@@ -55,7 +73,7 @@ export default function Showcase({ slug, filter, onSelect, onFilter, onLightbox,
   useEffect(() => {
     const el = rail.current;
     const btn = el?.querySelector(`[data-slug="${slug}"]`);
-    if (el && btn) el.scrollTo({ left: btn.offsetLeft - (el.clientWidth - btn.offsetWidth) / 2, behavior: reducedMotion() ? 'auto' : 'smooth' });
+    keepInView(el, btn);
     measure();
   }, [slug, filter, measure]);
   useEffect(() => {
@@ -68,7 +86,7 @@ export default function Showcase({ slug, filter, onSelect, onFilter, onLightbox,
   useEffect(() => {
     const ul = thumbs.current;
     const b = ul?.querySelector('[data-mi="' + mi + '"]');
-    if (ul && b) ul.scrollTo({ top: b.offsetTop - (ul.clientHeight - b.offsetHeight) / 2, left: b.offsetLeft - (ul.clientWidth - b.offsetWidth) / 2, behavior: reducedMotion() ? 'auto' : 'smooth' });
+    keepInView(ul, b);
   }, [mi, slug]);
 
   const step = (d) => {

@@ -326,7 +326,7 @@ export default function Showcase({ slug, filter, onSelect, onFilter, onLightbox,
                     <span className="simcard__body">
                       <b>{q.title}</b>
                       <small>{tr(q.genre)}</small>
-                      <span className={`tone tone--${stq.tone}`}>{stq.text} · {stampOf(q, lang)}</span>
+                      <span className={`tone tone--${stq.tone}`}>{q.state === 'launch' && stq.tone === 'plain' ? stq.text : `${stq.text} · ${stampOf(q, lang)}`}</span>
                     </span>
                   </button>
                 </li>

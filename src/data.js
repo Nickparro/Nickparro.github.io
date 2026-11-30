@@ -71,7 +71,7 @@ export const projects = [
       { label: 'Steam', href: 'https://store.steampowered.com/app/4806170/Its_Not_a_Bomb/', primary: true },
       { label: 'Press kit', href: 'https://goatstudios.dev/its-not-a-bomb-press-kit/' },
     ],
-    video: 'ptgelRLnHNM',
+    video: 'sREnjNliTjQ',
     gallery: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `assets/img/projects/its-not-a-bomb/shot-${n}.jpg`),
     moments: {
       title: T('At SOFA 2026', 'En SOFA 2026'),

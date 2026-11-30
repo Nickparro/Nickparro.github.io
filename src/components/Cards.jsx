@@ -69,7 +69,7 @@ export function ExperienceCard({ j, onOpen }) {
           <span>{tr(j.role)}</span>
         </span>
         <span className="exp__bar" aria-hidden="true"><i style={{ width: `${pct}%` }} /></span>
-        <span className="exp__time">{months} {tr(ui.card.months)}{!j.to ? ` · ${tr(ui.card.now)}` : ''}</span>
+        <span className="exp__time">{months} {tr(ui.card.months)}</span>
       </button>
     </li>
   );

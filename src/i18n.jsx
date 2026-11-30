@@ -32,10 +32,14 @@ const UI = {
   bb: {
     self: T('Game Developer · Software Engineer', 'Game Developer · Ingeniero de Software'),
     realName: T(
-      'My real name is <b>Nicolas Parroquiano</b>, but everyone calls me <b>Nick Parro</b>. I build multiplayer games in Unity and C#.',
-      'Mi nombre real es <b>Nicolas Parroquiano</b>, pero todos me dicen <b>Nick Parro</b>. Hago juegos multijugador en Unity y C#.'
+      'My real name is <b>Nicolas Parroquiano</b>, but everyone calls me <b>Nick Parro</b>.',
+      'Mi nombre real es <b>Nicolas Parroquiano</b>, pero todos me dicen <b>Nick Parro</b>.'
     ),
-    lead: T('Lead at Goat Studios', 'Líder en Goat Studios'),
+    pitch: T(
+      'I’m a game designer and developer. I turn <b>passion</b> and <b>creativity</b> into sustainable products.',
+      'Soy diseñador y desarrollador de videojuegos. Convierto la <b>pasión</b> y la <b>creatividad</b> en productos sostenibles.'
+    ),
+    lead: T('Co-founder of Goat Studios', 'Cofundador de Goat Studios'),
     trailer: T('Watch trailer', 'Ver tráiler'),
     learn: T('Learn more', 'Saber más'),
     cvBtn: T('CV', 'CV'),
@@ -47,6 +51,10 @@ const UI = {
     goat: T('Goat Studios', 'Goat Studios'),
     jams: T('Game Jams', 'Game Jams'),
     other: T('Other projects', 'Otros proyectos'),
+    all: T('All', 'Todos'),
+    similar: T('More projects', 'Más proyectos'),
+    filter: T('Filter projects by category', 'Filtrar proyectos por categoría'),
+    pick: T('Select a project', 'Selecciona un proyecto'),
     art: T('Art', 'Arte'),
     posters: T('Posters & key art', 'Pósters y key art'),
     sketches: T('Sketches', 'Bocetos'),

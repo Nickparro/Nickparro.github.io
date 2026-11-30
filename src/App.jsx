@@ -1,12 +1,14 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useLang } from './i18n.jsx';
 import { art, bySlug, education, events, experience, projects } from './data.js';
+import { reducedMotion } from './hooks.js';
 import Header from './components/Header.jsx';
-import Billboard from './components/Billboard.jsx';
+import Ambient from './components/Ambient.jsx';
+import Hero from './components/Hero.jsx';
 import Row from './components/Row.jsx';
-import { ArtCard, EducationCard, ExperienceCard, ProjectCard } from './components/Cards.jsx';
+import Showcase, { listFor } from './components/Showcase.jsx';
+import { ArtCard, EducationCard, ExperienceCard } from './components/Cards.jsx';
 import { PreviewProvider } from './components/Preview.jsx';
-import ProjectModal from './components/ProjectModal.jsx';
 import ExperienceModal from './components/ExperienceModal.jsx';
 import Lightbox from './components/Lightbox.jsx';
 import Search from './components/Search.jsx';
@@ -17,65 +19,68 @@ const slugFromHash = () => {
   const m = location.hash.match(ROUTE);
   return m && bySlug[m[1]] ? m[1] : null;
 };
+const toShowcase = () => document.getElementById('proyectos')?.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth' });
 
 export default function App() {
   const { tr, ui } = useLang();
-  const [slug, setSlug] = useState(slugFromHash);
+  const [sel, setSel] = useState(() => slugFromHash() || projects[0].slug);
+  const [filter, setFilter] = useState('all');
   const [exp, setExp] = useState(null);
   const [lightbox, setLightbox] = useState(null);
   const [searching, setSearching] = useState(false);
 
-  /* hash routing for projects (shareable links) */
-  useEffect(() => {
-    const sync = () => setSlug(slugFromHash());
-    addEventListener('popstate', sync);
-    addEventListener('hashchange', sync);
-    return () => {
-      removeEventListener('popstate', sync);
-      removeEventListener('hashchange', sync);
-    };
+  /* selecting a project only swaps the viewer; the URL keeps a shareable link */
+  const select = useCallback((s) => {
+    setSel(s);
+    history.replaceState(null, '', `#/proyecto/${s}`);
   }, []);
 
+  const onFilter = useCallback((f) => {
+    setFilter(f);
+    const list = listFor(f);
+    setSel((cur) => {
+      if (list.some((p) => p.slug === cur)) return cur;
+      history.replaceState(null, '', `#/proyecto/${list[0].slug}`);
+      return list[0].slug;
+    });
+  }, []);
+
+  /* links from search / events: show it in the viewer */
   const openProject = useCallback((s) => {
-    const url = `#/proyecto/${s}`;
-    if (slugFromHash()) history.replaceState({ np: 1 }, '', url);
-    else history.pushState({ np: 1 }, '', url);
-    setSlug(s);
-  }, []);
-  const closeProject = useCallback(() => {
-    if (history.state?.np) history.back();
-    else {
-      history.replaceState(null, '', location.pathname + location.search);
-      setSlug(null);
-    }
+    setFilter((f) => (f === 'all' || bySlug[s].cat === f ? f : 'all'));
+    select(s);
+    requestAnimationFrame(toShowcase);
+  }, [select]);
+
+  /* shared links and back/forward */
+  useEffect(() => {
+    if (slugFromHash()) setTimeout(toShowcase, 350);
+    const sync = () => {
+      const s = slugFromHash();
+      if (!s) return;
+      setFilter((f) => (f === 'all' || bySlug[s].cat === f ? f : 'all'));
+      setSel(s);
+      toShowcase();
+    };
+    addEventListener('hashchange', sync);
+    return () => removeEventListener('hashchange', sync);
   }, []);
 
-  const goat = projects.filter((p) => p.cat === 'goat');
-  const jams = projects.filter((p) => p.cat === 'jam');
-  const other = projects.filter((p) => p.cat === 'other');
   const openArt = (list, i) =>
     setLightbox({ start: i, items: list.map((a) => ({ src: a.src, alt: `${tr(a.title)} · ${a.project}`, caption: `${tr(a.title)} · ${a.project} · ${tr(a.medium)}, ${tr(a.date)}` })) });
 
-  const overlayOpen = !!slug || !!exp || !!lightbox || searching;
+  const overlayOpen = !!exp || !!lightbox || searching;
 
   return (
     <PreviewProvider onOpen={openProject}>
+      <Ambient />
       <a className="skip" href="#proyectos">Skip</a>
       <Header onSearch={() => setSearching(true)} />
       <main id="main">
-        <Billboard onOpen={openProject} paused={overlayOpen} />
+        <Hero paused={overlayOpen} />
 
         <div className="rows">
-          <CategoryHead id="proyectos" title={tr(ui.sections.projects)} />
-          <Row title={tr(ui.sections.goat)}>
-            {goat.map((p) => <ProjectCard key={p.slug} p={p} onOpen={openProject} />)}
-          </Row>
-          <Row title={tr(ui.sections.jams)}>
-            {jams.map((p) => <ProjectCard key={p.slug} p={p} onOpen={openProject} />)}
-          </Row>
-          <Row title={tr(ui.sections.other)}>
-            {other.map((p) => <ProjectCard key={p.slug} p={p} onOpen={openProject} />)}
-          </Row>
+          <Showcase slug={sel} filter={filter} onSelect={select} onFilter={onFilter} onOpen={openProject} onLightbox={(items, i) => setLightbox({ items, start: i })} />
 
           <CategoryHead id="arte" title={tr(ui.sections.art)} />
           <Row title={tr(ui.sections.paintings)} className="row--art">
@@ -105,7 +110,6 @@ export default function App() {
       </main>
       <Footer />
 
-      {slug && <ProjectModal slug={slug} onClose={closeProject} onNavigate={openProject} onLightbox={(items, i) => setLightbox({ items, start: i })} />}
       {exp && <ExperienceModal j={exp} onClose={() => setExp(null)} />}
       {searching && <Search onClose={() => setSearching(false)} onOpen={openProject} />}
       {lightbox && <Lightbox items={lightbox.items} start={lightbox.start} onClose={() => setLightbox(null)} />}

@@ -8,7 +8,7 @@ export function CategoryHead({ id, title, kicker }) {
   const [ref, seen] = useInView();
   return (
     <header ref={ref} id={id} className={`cat__head reveal ${seen ? 'is-in' : ''}`}>
-      <span className="cat__sun" aria-hidden="true" />
+      <span className="cat__mark" aria-hidden="true" />
       <h2 className="cat__title">{title}</h2>
       {kicker && <p className="cat__kicker">{kicker}</p>}
     </header>
@@ -197,7 +197,7 @@ export function CvSection() {
   const [ref, seen] = useInView();
   return (
     <section ref={ref} className={`cvband reveal ${seen ? 'is-in' : ''}`} aria-labelledby="cvTitle">
-      <div className="cvband__sun" aria-hidden="true" />
+      <div className="cvband__glow" aria-hidden="true" />
       <div className="cvband__copy">
         <p className="bb__eyebrow">PDF · 2026</p>
         <h3 id="cvTitle" className="cvband__title">{tr(ui.contact.cvTitle)}</h3>

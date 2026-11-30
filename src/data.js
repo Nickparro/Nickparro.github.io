@@ -69,7 +69,7 @@ export const projects = [
     },
     links: [
       { label: 'Steam', href: 'https://store.steampowered.com/app/4806170/Its_Not_a_Bomb/', primary: true },
-      { label: 'Press kit', href: 'presskit/ItsNotABomb_PressKit.zip', local: true },
+      { label: 'Press kit', href: 'https://goatstudios.dev/its-not-a-bomb-press-kit/' },
     ],
     video: 'ptgelRLnHNM',
     gallery: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `assets/img/projects/its-not-a-bomb/shot-${n}.jpg`),
@@ -165,7 +165,7 @@ export const projects = [
     soon: '2027',
     accent: '#F9D62E',
     thumb: 'assets/img/projects/money-laundering/thumb.jpg',
-    key: 'assets/img/projects/money-laundering/key.svg', // TEMP generated key art
+    key: 'assets/img/projects/money-laundering/thumb.jpg', // same image as the project selector
     logo: 'assets/img/projects/money-laundering/logo.png',
     summary: T(
       'One room, one washing machine that is also a casino roulette, a vending machine and a computer. Every three days your boss wants a bigger quota of dirty money cleaned. Bet red, black or green, keep a cut of what you wash and buy upgrades that bend the odds, one tile at a time.',
@@ -425,7 +425,7 @@ export const projects = [
     },
     links: [],
     video: '55rnwH-8nU0',
-    gallery: [1, 2, 3].map((n) => `assets/img/projects/the-impostor/shot-${n}.jpg`),
+    gallery: [1, 2, 3, 4, 5].map((n) => `assets/img/projects/the-impostor/trailer-${n}.jpg`),
   },
   {
     slug: 'that-cruise-trip',
@@ -450,7 +450,7 @@ export const projects = [
     facts: { Role: T('Level design · UI/UX · Cinematics', 'Diseño de niveles · UI/UX · Cinemáticas'), Engine: 'Unity', Time: T('7-day jam', 'Jam de 7 días') },
     links: [{ label: 'itch.io', href: 'https://goat-studios-games.itch.io/that-cruise-trip', primary: true }],
     video: '3XL8JOJE0yA',
-    gallery: [],
+    gallery: [1, 2, 3, 4, 5].map((n) => `assets/img/projects/that-cruise-trip/trailer-${n}.jpg`),
   },
   {
     slug: 'hazmat',
@@ -475,13 +475,13 @@ export const projects = [
     facts: { Role: T('Co-lead · Mechanics & puzzles · Level design · QA', 'Co-líder · Mecánicas y puzzles · Diseño de niveles · QA'), Engine: 'Unity · Netcode', Time: T('3 weeks', '3 semanas') },
     links: [{ label: 'itch.io', href: 'https://soybri.itch.io/hazmat', primary: true }],
     video: 'HCFALc1e8Hc',
-    gallery: [],
+    gallery: [1, 2, 3, 4, 5].map((n) => `assets/img/projects/hazmat/trailer-${n}.jpg`),
   },
   {
     slug: 'back-on-road',
     cat: 'jam',
     title: 'Back On Road',
-    studio: T('Game jam team', 'Equipo de game jam'),
+    studio: 'Generation Colombia',
     tagline: T('A narrative survival horror inspired by Fears to Fathom.', 'Un survival horror narrativo inspirado en Fears to Fathom.'),
     genre: T('Narrative horror', 'Terror narrativo'),
     platform: 'PC',
@@ -500,7 +500,7 @@ export const projects = [
     facts: { Role: T('Gameplay · UI/UX · Production', 'Gameplay · UI/UX · Producción'), Engine: 'Unity', Time: T('3-day jam', 'Jam de 3 días') },
     links: [{ label: 'itch.io', href: 'https://offsetdev.itch.io/back-on-road', primary: true }],
     video: 'Tn5MYZogIz8',
-    gallery: [],
+    gallery: [1, 2, 3, 4, 5].map((n) => `assets/img/projects/back-on-road/trailer-${n}.jpg`),
   },
 
 
@@ -769,6 +769,10 @@ const MONTHS = { en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'S
 // "Dec 2026" / "Dic 2026" when the month is known, otherwise just the year.
 export function stampOf(p, lang) {
   if (p.soon) return `${lang === 'es' ? 'PRONTO' : 'SOON'} ${p.soon}`;
+  if (p.release) {
+    const [ry, rm, rd] = p.release.split('-').map(Number);
+    return lang === 'es' ? `${rd} ${MONTHS.es[rm - 1]} ${ry}` : `${MONTHS.en[rm - 1]} ${rd}, ${ry}`;
+  }
   if (!p.date) return p.year;
   const [y, m] = p.date.split('-');
   return `${MONTHS[lang][Number(m) - 1]} ${y}`;
